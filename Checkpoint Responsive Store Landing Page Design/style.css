@@ -1,0 +1,49 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Hero Section Styling ===== */
+.hero {
+  background: url("https://via.placeholder.com/1200x500") center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); /* dark overlay for readability */
+}
+
+.hero div {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Footer Styling ===== */
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .hero {
+    height: 60vh;
+  }
+  .logo {
+    font-size: 1.2rem;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
